@@ -3,7 +3,7 @@
 ======================================
 Name: Prerna Kaushik
 Roll Number: 2601730384
-Date: 27-11-2026
+Date: 02-12-2026
 
 CPU INFORMATION
 CPU Model:                               Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz
@@ -11,13 +11,13 @@ Number of Cores: 8
 
 MEMORY INFORMATION
 Total Memory: 3.7Gi
-Used Memory: 489Mi
+Used Memory: 508Mi
 
 TOP 3 PROCESSES BY CPU USAGE
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.8  0.3  24404 15568 ?        Ss   15:47   0:04 /sbin/init
-root          98  0.3  0.3  35124 12132 ?        Ss   15:47   0:01 /usr/lib/systemd/systemd-udevd
-adminpr+     434  0.2  0.3  22376 13740 ?        Ss   15:48   0:01 /usr/lib/systemd/systemd --user
+root           1  0.5  0.3  24620 15536 ?        Ss   05:59   0:04 /sbin/init
+root         108  0.2  0.3  34976 12160 ?        Ss   05:59   0:01 /usr/lib/systemd/systemd-udevd
+root         175  0.1  0.7  44112 29832 ?        Ss   05:59   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
 
 Report generated successfully.
 ======================================
