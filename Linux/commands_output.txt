@@ -1,18 +1,20 @@
-total 140
-drwxr-x--- 11 adminprerna adminprerna  4096 Nov 27 15:47 .
+===== HOME DIRECTORY =====
+total 148
+drwxr-x--- 12 adminprerna adminprerna  4096 Nov 27 16:08 .
 drwxr-xr-x  3 root        root         4096 Oct 21 13:48 ..
--rw-------  1 adminprerna adminprerna 19936 Nov 27 15:46 .bash_history
+-rw-------  1 adminprerna adminprerna 22036 Nov 30 01:09 .bash_history
 -rw-r--r--  1 adminprerna adminprerna   220 Oct 21 13:48 .bash_logout
 -rw-r--r--  1 adminprerna adminprerna  3771 Oct 21 13:48 .bashrc
 drwxr-x---  4 adminprerna adminprerna  4096 Oct 21 13:54 .cache
 drwxr-x---  3 adminprerna adminprerna  4096 Oct 21 13:53 .config
 -rw-r--r--  1 adminprerna adminprerna    94 Nov 15 16:17 .gitconfig
 drwxr-xr-x  2 adminprerna adminprerna  4096 Nov 27 15:47 .landscape
--rw-------  1 adminprerna adminprerna    20 Nov 21 05:35 .lesshst
+-rw-------  1 adminprerna adminprerna    20 Nov 27 16:08 .lesshst
 drwx------  3 adminprerna adminprerna  4096 Oct 24 05:11 .local
--rw-rw-r--  1 adminprerna adminprerna     0 Nov 27 15:47 .motd_shown
+-rw-rw-r--  1 adminprerna adminprerna     0 Dec  2 06:00 .motd_shown
 -rw-r--r--  1 adminprerna adminprerna   807 Oct 21 13:48 .profile
 drwxr-xr-x  8 adminprerna adminprerna  4096 Nov 27 15:49 DeveloperPortfolio
+drwxr-xr-x  2 adminprerna adminprerna  4096 Nov 27 15:57 DeveloperPortfolio_Backups
 drwxr-xr-x  7 adminprerna adminprerna  4096 Nov 25 08:24 Downloads
 -rw-r--r--  1 adminprerna adminprerna   663 Nov 12 08:27 MARKDOWN_GUIDE.md
 -rw-r--r--  1 adminprerna adminprerna  1362 Nov 12 08:28 README.md
@@ -30,37 +32,40 @@ drwxr-xr-x  3 adminprerna adminprerna  4096 Nov 25 16:17 developer-portfolio
 -rwxr-xr-x  1 adminprerna adminprerna   571 Oct 24 05:57 script5_organizer.sh
 -rwxr-xr-x  1 adminprerna adminprerna   743 Oct 24 05:59 script6_sysreport.sh
 -rw-r--r--  1 adminprerna adminprerna    18 Oct 30 13:31 students.txt
+===== RUNNING PROCESSES =====
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  1.9  0.3  24404 15568 ?        Ss   15:47   0:04 /sbin/init
-root           2  0.0  0.0   3820  2520 hvc0     Sl+  15:47   0:00 /init
-root           3  0.0  0.0   3680  2224 hvc0     S+   15:47   0:00 init-watcher
-root           8  0.0  0.0   3820  2292 hvc0     Sl+  15:47   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          54  0.2  0.4  42468 19464 ?        S<s  15:47   0:00 /usr/lib/systemd/systemd-journald
-systemd+      86  0.1  0.3  22448 14444 ?        Ss   15:47   0:00 /usr/lib/systemd/systemd-resolved
-root          98  0.7  0.3  35124 12132 ?        Ss   15:47   0:01 /usr/lib/systemd/systemd-udevd
-root         158  0.1  0.0   2888  2012 ?        Ss   15:47   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
-root         159  0.0  0.0   4472  3128 ?        Ss   15:47   0:00 /usr/sbin/cron -f -P
+root           1  1.0  0.3  24620 15536 ?        Ss   05:59   0:03 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  05:59   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   05:59   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  05:59   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          63  0.1  0.5  50668 20076 ?        S<s  05:59   0:00 /usr/lib/systemd/systemd-journald
+systemd+      95  0.1  0.3  22448 14492 ?        Ss   05:59   0:00 /usr/lib/systemd/systemd-resolved
+root         108  0.3  0.3  34976 12160 ?        Ss   05:59   0:01 /usr/lib/systemd/systemd-udevd
+root         135  0.0  0.0   2888  2012 ?        Ss   05:59   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         143  0.0  0.0   4472  3080 ?        Ss   05:59   0:00 /usr/sbin/cron -f -P
+===== DISK USAGE =====
 Filesystem      Size  Used Avail Use% Mounted on
 none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
 /dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
 none            1.9G  4.0K  1.9G   1% /mnt/wsl
-drivers         326G  115G  211G  36% /usr/lib/wsl/drivers
+drivers         326G  109G  217G  34% /usr/lib/wsl/drivers
 /dev/sdd       1007G  1.5G  955G   1% /
-none            1.9G   36K  1.9G   1% /mnt/wslg
+none            1.9G   32K  1.9G   1% /mnt/wslg
 none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
 rootfs          1.9G  3.4M  1.9G   1% /init
 none            1.9G  516K  1.9G   1% /run
 none            1.9G     0  1.9G   0% /run/lock
 none            1.9G     0  1.9G   0% /run/shm
-C:\             326G  115G  211G  36% /mnt/c
 none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
 none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             326G  109G  217G  34% /mnt/c
 D:\             150G   99M  150G   1% /mnt/d
 tmpfs           1.9G     0  1.9G   0% /tmp
 none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
 tmpfs           384M   12K  384M   1% /run/user/1000
+===== MEMORY =====
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       482Mi       3.3Gi       4.1Mi       135Mi       3.3Gi
+Mem:           3.7Gi       512Mi       3.2Gi       4.1Mi       220Mi       3.2Gi
 Swap:          1.0Gi          0B       1.0Gi

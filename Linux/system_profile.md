@@ -1,19 +1,20 @@
 # System Profile
 
+## Hardware Specifications
+
 | Component | Specification |
 |---|---|
-| CPU Model | Ubuntu CPU Model |
-| Number of Cores | CPU Cores |
-| Total RAM | Total RAM |
-| Available RAM | Available RAM |
-| Primary Storage | Disk Size |
-| Storage Type | SSD/HDD |
-| Operating System | Ubuntu |
-| Kernel Version | Linux Kernel Version |
+| CPU Model | Add your CPU model |
+| CPU Cores | Add core count |
+| Total RAM | Add RAM |
+| Available RAM | Add available RAM |
+| Storage | Add SSD/HDD details |
+| Operating System | Add OS name |
+| Kernel Version | Add kernel version |
 
-# Binary Number Representation
+## Binary Number Representation
 
-## Decimal to Binary: 75
+### Decimal 75 to Binary
 
 75 / 2 = 37 remainder 1
 37 / 2 = 18 remainder 1
@@ -23,22 +24,14 @@
 2 / 2 = 1 remainder 0
 1 / 2 = 0 remainder 1
 
-Answer: (75)10 = (1001011)2
+Binary = 1001011
 
-## Binary to Decimal: 110101
+### Binary 110101 to Decimal
 
-1 x 2^5 = 32
-1 x 2^4 = 16
-0 x 2^3 = 0
-1 x 2^2 = 4
-0 x 2^1 = 0
-1 x 2^0 = 1
+= 1×32 + 1×16 + 0×8 + 1×4 + 0×2 + 1×1
 
-Total = 53
+= 32 + 16 + 4 + 1
 
-Answer: (110101)2 = (53)10
+= 53
 
-## Why Computers Use Binary
-
-Computers use binary because electronic circuits
-represent two states: ON (1) and OFF (0).
+Computers use binary because digital circuits work with two states: ON and OFF.
