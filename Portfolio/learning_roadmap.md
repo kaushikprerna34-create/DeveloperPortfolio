@@ -1,48 +1,142 @@
+# K.R. MANGALAM UNIVERSITY
+# B.Tech CSE AIML
+# SIX-SEMESTER LEARNING ROADMAP
 
-# MY LEARNING ROADMAP
-
-**Name:** Prerna Kaushik  
-**Roll Number:** 2601730384  
-**Date:** 27 November 2026  
-
-## Semester 1 – Foundation Skills
-
-- Linux operating system and terminal commands
+## SEMESTER 1 - FOUNDATIONS
+Skills:
+- Python Basics
+- Linux and Bash
 - Git and GitHub
-- Bash scripting
-- API integration using curl
-- JSON data handling using jq
-- Markdown documentation
-- Basic HTML
-- Completed DeveloperPortfolio Capstone Project
+- Binary Number Systems
 
-## Semester 2 – Intermediate Skills
+Projects:
+- CSE103 Lab Portfolio
+- GitHub Profile README
 
-- Python programming
+Certification:
+- HackerRank Python Basic
+
+## SEMESTER 2 - CORE COMPUTER SCIENCE
+Skills:
 - Data Structures and Algorithms
-- Database Management Systems
-- SQL
-- Web Development Basics
-- Problem Solving
+- Python OOP
+- C++ Basics
+- Arrays, Stacks, Queues and Trees
 
-## Semester 3 – Advanced Skills
+Projects:
+- DSA Implementation Repository
+- Student Management System
 
+Certification:
+- NPTEL Python Programming (if offered)
+
+## SEMESTER 3 - INTERMEDIATE
+Skills:
+- SQL and MySQL
+- HTML, CSS and JavaScript
+- DBMS
+- Operating Systems
+- Computer Networks
+
+Projects:
+- Student Record Management System
+- Personal Portfolio Website
+
+Certification:
+- freeCodeCamp Responsive Web Design
+
+## SEMESTER 4 - INTERMEDIATE ADVANCED
+Skills:
+- Flask or Django
+- REST APIs
 - Advanced Python
+- Software Engineering
+- Algorithms
+
+Projects:
+- Task Manager Application
+- Python and MySQL Project
+
+Certification:
+- AWS Cloud Practitioner Essentials
+
+## SEMESTER 5 - SPECIALIZATION
+Chosen Track: B - Data Science and AI/ML
+
+Skills:
 - NumPy and Pandas
+- Matplotlib
+- Scikit-learn
+- Machine Learning
 - Data Analysis
-- Data Visualization
-- Statistics
-- Machine Learning Fundamentals
+- Jupyter Notebook
 
-## Certifications
+Projects:
+- Student Performance Prediction
+- AI-Based Study Planner
 
-- Python Essentials
-- Linux Fundamentals
-- Git and GitHub
+Certification:
+- Kaggle Micro-Courses
 
-## Career Goal
+Internship:
+- Apply for AI/ML internships.
 
-My goal is to become a skilled technology professional.
-I will continue learning programming, Linux, databases,
-and data analysis to build practical projects and improve
-my technical knowledge.
+## SEMESTER 6 - INDUSTRY READY
+Skills:
+- Advanced Machine Learning
+- Deep Learning Basics
+- Model Evaluation
+- ML Model Deployment
+
+Projects:
+- Major AI/ML Capstone Project
+- Team-Based Project
+
+Career Goals:
+- Prepare technical resume.
+- Practice DSA and interviews.
+- Apply for campus placements.
+- Target AI/ML Engineer opportunities.
+
+## PERSONAL PROJECT IDEA
+Project: AI-Based Student Study Planner
+
+Description:
+An application that helps students organize study
+schedules, manage tasks and monitor learning progress.
+
+Technologies:
+Python, Machine Learning, HTML, CSS and Database.
+
+## MONTHLY TARGETS
+
+December 2026:
+- Solve 15 Python problems.
+- Learn Git and GitHub commands.
+- Complete 10 freeCodeCamp steps.
+
+January 2027:
+- Learn Python functions and OOP.
+- Practice Linux commands.
+- Prepare for HackerRank Python Basic.
+
+February 2027:
+- Build one Python project.
+- Upload code to GitHub.
+- Improve problem-solving skills.
+
+## MENTOR
+Faculty Member / Senior Student:
+[Add actual mentor name]
+
+## MILESTONES
+Semester 1: Python basics and GitHub portfolio.
+Semester 2: DSA and OOP.
+Semester 3: SQL and Web Development.
+Semester 4: Backend development and internship applications.
+Semester 5: AI/ML specialization and projects.
+Semester 6: Capstone project and placement preparation.
+
+Last Updated: 25 November 2026
+University: K.R. Mangalam University
+Course: B.Tech CSE AIML
